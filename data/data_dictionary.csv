@@ -1,0 +1,30 @@
+feature,type,description,used_by_model
+study_stage,categorical,Current study-abroad journey stage,true
+primary_channel,categorical,Primary or most recent interaction channel,true
+destination_country,categorical,Student destination country,true
+destination_city,categorical,Student destination city,true
+intake_days,numeric,Days until intended study intake,true
+university_confirmed,binary,Whether the student has confirmed a university,true
+budget_known,binary,Whether monthly accommodation budget is known,true
+budget_monthly_gbp,numeric,Monthly accommodation budget normalised to GBP equivalent in synthetic data,true
+property_views_7d,count,Property detail views in the last seven days,true
+distinct_properties_7d,count,Distinct properties viewed in the last seven days,true
+saved_properties_30d,count,Properties saved in the last thirty days,true
+comparisons_7d,count,Property comparisons in the last seven days,true
+calculator_uses_30d,count,Cost-of-living or budget calculator uses in the last thirty days,true
+whatsapp_messages_7d,count,WhatsApp messages in the last seven days,true
+student_initiated_whatsapp,binary,Whether the student initiated a WhatsApp conversation,true
+call_requested_30d,binary,Whether a call was requested in the last thirty days,true
+call_connected_30d,binary,Whether a call was connected in the last thirty days,true
+pricing_questions_30d,count,Pricing questions in the last thirty days,true
+availability_questions_30d,count,Availability questions in the last thirty days,true
+deposit_questions_30d,count,Deposit questions in the last thirty days,true
+contract_questions_30d,count,Contract questions in the last thirty days,true
+booking_page_visits_7d,count,Booking page visits in the last seven days,true
+booking_started_30d,binary,Whether booking flow was started in the last thirty days,true
+days_since_last_activity,numeric,Days since most recent recorded activity,true
+contact_consent,binary,Permission to contact through a given channel,false
+booking_within_14d,target,Synthetic booking outcome within fourteen days after snapshot,false
+synthetic_label_probability,synthetic diagnostic,Latent data-generation probability; excluded from model features,false
+student_id,identifier,Synthetic student identifier,false
+snapshot_date,timestamp,Date of the student snapshot; used for chronological splitting only,false

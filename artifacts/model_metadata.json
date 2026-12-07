@@ -1,0 +1,135 @@
+{
+  "model_version": "1.0.0-synthetic",
+  "model_name": "Calibrated HistGradientBoostingClassifier",
+  "model_hyperparameters": {
+    "learning_rate": 0.075,
+    "max_iter": 170,
+    "max_leaf_nodes": 23,
+    "min_samples_leaf": 35,
+    "l2_regularization": 1.5,
+    "calibration": "sigmoid",
+    "calibration_cv": 3
+  },
+  "target": "booking_within_14d",
+  "target_definition": "Synthetic outcome: whether an accommodation booking occurs within 14 days of the snapshot.",
+  "rows_generated": 30000,
+  "train_rows": 21000,
+  "validation_rows": 4500,
+  "test_rows": 4500,
+  "positive_rate_all": 0.2337,
+  "positive_rate_train": 0.23623809523809525,
+  "positive_rate_validation": 0.22822222222222222,
+  "positive_rate_test": 0.22733333333333333,
+  "date_train_start": "2026-06-11",
+  "date_train_end": "2026-10-14",
+  "date_validation_start": "2026-10-14",
+  "date_validation_end": "2026-11-10",
+  "date_test_start": "2026-11-10",
+  "date_test_end": "2026-12-07",
+  "features": [
+    "study_stage",
+    "primary_channel",
+    "destination_country",
+    "destination_city",
+    "intake_days",
+    "university_confirmed",
+    "budget_known",
+    "budget_monthly_gbp",
+    "property_views_7d",
+    "distinct_properties_7d",
+    "saved_properties_30d",
+    "comparisons_7d",
+    "calculator_uses_30d",
+    "whatsapp_messages_7d",
+    "student_initiated_whatsapp",
+    "call_requested_30d",
+    "call_connected_30d",
+    "pricing_questions_30d",
+    "availability_questions_30d",
+    "deposit_questions_30d",
+    "contract_questions_30d",
+    "booking_page_visits_7d",
+    "booking_started_30d",
+    "days_since_last_activity"
+  ],
+  "metrics": {
+    "roc_auc": 0.8208869287941903,
+    "average_precision": 0.6137876113087218,
+    "brier_score": 0.1294603719499986,
+    "baseline_brier_score": 0.17565288888888886,
+    "brier_skill_score": 0.26297612997478137,
+    "log_loss": 0.40999499427613817,
+    "accuracy": 0.6313333333333333,
+    "precision": 0.3688118811881188,
+    "recall": 0.873900293255132,
+    "f1": 0.5187119234116623,
+    "threshold": 0.15000000000000002,
+    "threshold_strategy": "Recall-conscious F2 threshold selected on validation data",
+    "balanced_threshold": 0.32,
+    "balanced_precision": 0.5107806691449814,
+    "balanced_recall": 0.6715542521994134,
+    "balanced_f1": 0.5802364864864865,
+    "test_prevalence": 0.22733333333333333,
+    "calibration_bins": [
+      {
+        "mean_predicted": 0.03227153261928028,
+        "observed_rate": 0.03111111111111111
+      },
+      {
+        "mean_predicted": 0.05093269245137152,
+        "observed_rate": 0.04
+      },
+      {
+        "mean_predicted": 0.07192866942164398,
+        "observed_rate": 0.04666666666666667
+      },
+      {
+        "mean_predicted": 0.10082974297398961,
+        "observed_rate": 0.10222222222222223
+      },
+      {
+        "mean_predicted": 0.14467390832198412,
+        "observed_rate": 0.1111111111111111
+      },
+      {
+        "mean_predicted": 0.19768913110993971,
+        "observed_rate": 0.19555555555555557
+      },
+      {
+        "mean_predicted": 0.27271112834481,
+        "observed_rate": 0.22
+      },
+      {
+        "mean_predicted": 0.3767632290807169,
+        "observed_rate": 0.3288888888888889
+      },
+      {
+        "mean_predicted": 0.5030429208057625,
+        "observed_rate": 0.45555555555555555
+      },
+      {
+        "mean_predicted": 0.6807430192361488,
+        "observed_rate": 0.7422222222222222
+      }
+    ],
+    "test_rows": 4500,
+    "confusion_matrix": [
+      [
+        1947,
+        1530
+      ],
+      [
+        129,
+        894
+      ]
+    ]
+  },
+  "data_origin": "Generated synthetic data; no University Living customer or booking records were used.",
+  "limitations": [
+    "Metrics measure recovery of synthetic labels, not real-world University Living booking accuracy.",
+    "The synthetic labels are generated from a designed behavioural propensity function.",
+    "Real deployment requires consented historical interactions and observed booking outcomes.",
+    "The model estimates a 14-day booking outcome and does not infer a student's private intentions.",
+    "A score is a prioritisation aid, not a guarantee or a decision to contact a student."
+  ]
+}
