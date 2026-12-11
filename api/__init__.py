@@ -1,0 +1,1 @@
+"""University Living FastAPI integration."""
